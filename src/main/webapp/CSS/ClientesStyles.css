@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* === ESTRUCTURA GENERAL === */
+body {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f4f5f7;
+}
+
+/* === MENÚ LATERAL === */
+.menu {
+    width: 200px;
+    background-color: #2962ff;
+    color: #fff;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.menu__titulo {
+    font-size: 1.3em;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.menu ul {
+    list-style: none;
+    width: 100%;
+}
+
+.menu li {
+    margin-bottom: 15px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    display: block;
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.menu a.activo {
+    text-decoration: underline;
+}
+
+/* === CONTENIDO PRINCIPAL === */
+.contenido {
+    flex: 1;
+    padding: 40px;
+}
+
+/* === ENCABEZADO === */
+.titulo {
+    font-size: 1.8em;
+    margin-bottom: 5px;
+}
+
+.usuario {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* === TARJETA BLANCA (FORMULARIO) === */
+.tabla-container {
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.subtitulo {
+    font-size: 1.3em;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* === FORMULARIO === */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.fila {
+    display: flex;
+    gap: 20px;
+}
+
+label {
+    width: 180px;
+    font-weight: 600;
+    align-self: center;
+}
+
+input,
+select {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #2962ff;
+    outline: none;
+    background-color: #fff;
+}
+
+/* === BOTÓN === */
+.botonera {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.btn-guardar {
+    background-color: #2962ff;
+    color: #fff;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.btn-guardar:hover {
+    background-color: #2447b8;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+    body {
+        flex-direction: column;
+    }
+    .menu {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 15px;
+        height: auto;
+    }
+    .contenido {
+        padding: 20px;
+    }
+    .fila {
+        flex-direction: column;
+    }
+    label {
+        width: 100%;
+    }
+}
+.mensaje-error {
+    background-color: #f8d7da;
+    color: #842029;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #f5c2c7;
+}
+.mensaje-exito {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #badbcc;
+}

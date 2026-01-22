@@ -1,0 +1,81 @@
+@charset "UTF-8";
+
+/* RESETS */
+
+body{
+	width: 100%;
+	height: 100vh;
+	
+	margin: 0;
+	
+	background-color: #e9eee7;
+    font-family: sans-serif;
+
+    box-sizing: border-box;
+}
+
+h2{
+	margin: 0;
+}
+
+/* FORMULARIO */
+
+.Login{
+    height: 100vh;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Login__Form{
+	background-color: #fff;
+	
+	display: flex;
+	flex-direction: column;
+
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.Login__Titulo{
+    margin-bottom: 12px;
+}
+
+.Login__Input{
+    display: block;
+
+    margin: 4px 0 24px;
+    height: 24px;
+
+    border-radius: 6px;
+    width: 300px;
+}
+
+.Login__Input:focus{
+    outline: 2px solid #1976d2;
+    outline-offset: -1px;
+}
+
+.Login__Submit{
+    width: 120px;
+    height: 32px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #1976d2;
+    color: #fff;
+
+    cursor: pointer;
+
+    align-self: center;
+
+    margin-top: 18px;
+}
+
+.Login__Submit:hover{
+    background-color: #1565c0;
+}
